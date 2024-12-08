@@ -6,7 +6,7 @@
 
 ## Setting up
 > [!NOTE]
-> If you're using Python 3.12 on Linux you can face bad problem with `distutils` which was deleted from python 3.12, you'll need to install it > manually, google it for your distribution, here is some for popular ones  
+> If you're using Python 3.12 on Linux you can face bad problem with `distutils` which was deleted from python 3.12, you'll need to install it manually, google it for your distribution, here is some for popular ones  
 > ```bash
 > # Arch (and Arch based-distros)
 > pacman -S python-distutils-extra
