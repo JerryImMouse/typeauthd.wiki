@@ -12,9 +12,9 @@ Discord Developer Docs: https://discord.com/developers/docs/
   - [Delete](#Delete)
   - [Link](#Link)
 
-# <a href="Api"></a> Api
+# <a name="Api"></a> Api
 
-## <a href="Uuid"></a> UUID
+## <a name="Uuid"></a> UUID
 [Back to top](#top)
 
 Returns UserID by DiscordID
@@ -39,7 +39,7 @@ GET /api/uuid
 }
 ```
 
-## <a href="Identify"></a> Identify
+## <a name="Identify"></a> Identify
 [Back to top](#top)
 
 Returns identify scope from discord as JSON
@@ -64,7 +64,7 @@ GET /api/identify
 }
 ```
 
-## <a href="Roles"></a> Roles
+## <a name="Roles"></a> Roles
 [Back to top](#top)
 
 Returns roles of the user at certain guild.
@@ -91,7 +91,7 @@ GET /api/roles
 }
 ```
 
-## <a href="Guilds"></a> Guilds
+## <a name="Guilds"></a> Guilds
 [Back to top](#top)
 
 Returns guilds of the user.
@@ -118,7 +118,7 @@ GET /api/guilds
 }
 ```
 
-## <a href="Extra"></a> Extra
+## <a name="Extra"></a> Extra
 [Back to top](#top)
 
 Returns extra data of the user.
@@ -143,7 +143,7 @@ GET /api/extra
 }
 ```
 
-## <a href="Delete"></a> Delete
+## <a name="Delete"></a> Delete
 [Back to top](#top)
 
 Deletes user record from database.
@@ -161,7 +161,7 @@ POST /api/delete
 ### Authorization
 `Authorization: Bearer TOKEN`
 
-## <a href="Link"></a> Link
+## <a name="Link"></a> Link
 [Back to top](#top)
 
 Generates link for authorization according to provided UUID.
