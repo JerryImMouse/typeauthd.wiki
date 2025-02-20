@@ -44,7 +44,7 @@ docker run -d \
   -p 127.0.0.1:6000:2424 \
   -e NODE_ENV=production \
   -v /path/to/appconfig.json:/app/appconfig.json \
-  jerryimmouse/typeauthd:latest
+  ghcr.io/jerryimmouse/typeauthd:latest
 ```
 
 Compose file
