@@ -43,7 +43,7 @@ docker run -d \
   --name "typeauthd" \
   -p 127.0.0.1:6000:2424 \
   -e NODE_ENV=production \
-  -v /docker/discord_auth/stalker/appconfig.json:/app/appconfig.json \
+  -v /path/to/appconfig.json:/app/appconfig.json \
   jerryimmouse/typeauthd:latest
 ```
 
@@ -59,7 +59,7 @@ services:
     environment:
       - NODE_ENV=production
     volumes:
-      - /docker/discord_auth/stalker/appconfig.json:/app/appconfig.json
+      - /path/to/appconfig.json:/app/appconfig.json
 ```
 
 ### Using Dockerfile
@@ -72,6 +72,6 @@ docker run -d \
   --name "typeauthd" \
   -p 127.0.0.1:6000:2424 \
   -e NODE_ENV=production \
-  -v /docker/discord_auth/stalker/appconfig.json:/app/appconfig.json \
+  -v /path/to/appconfig.json:/app/appconfig.json \
   typeauthd:latest
 ```
