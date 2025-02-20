@@ -72,7 +72,11 @@ Here is the the whole, properly documented, configuration fields.
         // from another route(not root), specify all other parts here.
         // E.g I want to host this on /discord/ route, I should set this to
         // `"pathBase": "/discord"`
-        "pathBase": "/"
+        "pathBase": "/",
+        
+        // Minimum logs level, allowed: debug, info, warn, error.
+        // Useful in development and deploying, when you're specifying pathBase and need to log all requests(debug mode).
+        "logLevel": "info"
     },
     
     // Data to setup OAuth2, the most important here IMO.
@@ -158,7 +162,8 @@ The list of default values below:
         "admin": {
             "pageSize": 30
         },
-        "pathBase": "/"
+        "pathBase": "/".
+        "logLevel": "info"
     }
 }
 ```
