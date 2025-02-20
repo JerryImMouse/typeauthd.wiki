@@ -26,7 +26,7 @@ GET /api/uuid
 ### Request URL Parameters
 | Name     | Type       | Description                           |
 |----------|------------|---------------------------------------|
-| method | `String` | Method to search for record in database. `ss14` or `discord`, this one influences on what value `id` is waiting for. |
+| method | `String` | Method to search for record in database. `uid` or `discord`, this one influences on what value `id` is waiting for. |
 | id | `String` | ID to search record by in database. Set this according to `method` |
 
 ### Authorization
@@ -51,7 +51,7 @@ GET /api/identify
 ### Request URL Parameters
 | Name     | Type       | Description                           |
 |----------|------------|---------------------------------------|
-| method | `String` | Method to search for record in database. `ss14` or `discord`, this one influences on what value `id` is waiting for. |
+| method | `String` | Method to search for record in database. `uid` or `discord`, this one influences on what value `id` is waiting for. |
 | id | `String` | ID to search record by in database. Set this according to `method` |
 
 ### Authorization
@@ -76,7 +76,7 @@ GET /api/roles
 ### Request URL Parameters
 | Name     | Type       | Description                           |
 |----------|------------|---------------------------------------|
-| method | `String` | Method to search for record in database. `ss14` or `discord`, this one influences on what value `id` is waiting for. |
+| method | `String` | Method to search for record in database. `uid` or `discord`, this one influences on what value `id` is waiting for. |
 | id | `String` | ID to search record by in database. Set this according to `method` |
 | guildId | `String` | Guild ID of the server to return roles from. |
 
@@ -103,10 +103,8 @@ GET /api/guilds
 ### Request URL Parameters
 | Name     | Type       | Description                           |
 |----------|------------|---------------------------------------|
-| method | `String` | Method to search for record in database. `ss14` or `discord`, this one influences on what value `id` is waiting for. |
+| method | `String` | Method to search for record in database. `uid` or `discord`, this one influences on what value `id` is waiting for. |
 | id | `String` | ID to search record by in database. Set this according to `method` |
-| guildId | `String` | Guild ID of the server to return roles from. |
-
 
 ### Authorization
 `Authorization: Bearer TOKEN`
@@ -130,7 +128,7 @@ GET /api/extra
 ### Request URL Parameters
 | Name     | Type       | Description                           |
 |----------|------------|---------------------------------------|
-| method | `String` | Method to search for record in database. `ss14` or `discord`, this one influences on what value `id` is waiting for. |
+| method | `String` | Method to search for record in database. `uid` or `discord`, this one influences on what value `id` is waiting for. |
 | id | `String` | ID to search record by in database. Set this according to `method` |
 
 ### Authorization
@@ -155,7 +153,7 @@ POST /api/delete
 ### Request URL Parameters
 | Name     | Type       | Description                           |
 |----------|------------|---------------------------------------|
-| method | `String` | Method to search for record in database. `ss14` or `discord`, this one influences on what value `id` is waiting for. |
+| method | `String` | Method to search for record in database. `uid` or `discord`, this one influences on what value `id` is waiting for. |
 | id | `String` | ID to search record by in database. Set this according to `method` |
 
 ### Authorization
