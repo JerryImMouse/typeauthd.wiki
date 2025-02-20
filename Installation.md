@@ -32,3 +32,46 @@ or use the main file directly via
 ```
 node dist/index.js
 ```
+
+## Docker
+
+To set typeauthd via docker you can use github package registry(ghcr) or build it on your own.
+
+### Using GHCR
+```bash
+docker run -d \
+  --name "typeauthd" \
+  -p 127.0.0.1:6000:2424 \
+  -e NODE_ENV=production \
+  -v /docker/discord_auth/stalker/appconfig.json:/app/appconfig.json \
+  jerryimmouse/typeauthd:latest
+```
+
+Compose file
+```yaml
+services:
+  typeauthd.stalker:
+    image: jerryimmouse/typeauthd:latest
+    container_name: "typeauthd"
+    hostname: "typeauthd"
+    ports:
+      - 127.0.0.1:6000:2424
+    environment:
+      - NODE_ENV=production
+    volumes:
+      - /docker/discord_auth/stalker/appconfig.json:/app/appconfig.json
+```
+
+### Using Dockerfile
+Using dockerfile means building typeauthd image on your own.
+```bash
+git clone https://github.com/JerryImMouse/typeauthd.git
+cd typeauthd
+docker build -t typeauthd .
+docker run -d \
+  --name "typeauthd" \
+  -p 127.0.0.1:6000:2424 \
+  -e NODE_ENV=production \
+  -v /docker/discord_auth/stalker/appconfig.json:/app/appconfig.json \
+  typeauthd:latest
+```
