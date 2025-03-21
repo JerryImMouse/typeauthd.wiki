@@ -9,6 +9,7 @@ Discord Developer Docs: https://discord.com/developers/docs/
   - [Roles](#Roles)
   - [Guilds](#Guilds)
   - [Extra](#Extra)
+  - [Patch Extra](#PatchExtra)
   - [Delete](#Delete)
   - [Link](#Link)
 
@@ -135,11 +136,24 @@ GET /api/extra
 `Authorization: Bearer TOKEN`
 
 ### Response JSON
-```json
-{
-    read discord docs...
-}
+Extra data as JSON
+
+## <a name="PatchExtra"></a> Patch Extra
+[Back to top](#top)
+
+Patches user's extra data.
 ```
+PATCH /api/extra
+```
+
+### Request URL Parameters
+| Name     | Type       | Description                           |
+|----------|------------|---------------------------------------|
+| method | `String` | Method to search for record in database. `uid` or `discord`, this one influences on what value `id` is waiting for. |
+| id | `String` | ID to search record by in database. Set this according to `method` |
+
+### Authorization
+`Authorization: Bearer TOKEN`
 
 ## <a name="Delete"></a> Delete
 [Back to top](#top)
